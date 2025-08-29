@@ -1,0 +1,520 @@
+/* Full screen black background */
+
+*{
+margin:0;
+padding: 0;
+box-sizing : border-box;
+font-family: gilroy;
+}
+html,
+body{
+height:100%;
+width:100%;
+}
+.home-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;   /* full height */
+  width: 100%;    /* full width */
+  background: #000;   /* black background */
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+/* White card */
+.form-box {
+  background: #111; /* thoda dark grey for contrast */
+  padding: 2rem;
+  border-radius: 15px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.5);
+  width: 410px;
+  border: 2px solid #333;
+  text-align: center;
+  color: white;
+}
+
+/* Logo + Title */
+.logo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 1.5rem;
+}
+
+.logo img {
+  width: 60px;
+  margin-bottom: 10px;
+}
+
+.logo h2 {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #4f46e5;
+}
+
+/* Inputs */
+input {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+  border-radius: 8px;
+  border: 1px solid #444;
+  outline: none;
+  font-size: 1rem;
+  background: #222;
+  color: white;
+}
+
+input::placeholder {
+  color: #aaa;
+}
+
+input:focus {
+  border-color: #4f46e5;
+  box-shadow: 0 0 5px rgba(79,70,229,0.7);
+}
+
+/* Button */
+button {
+  width: 100%;
+  padding: 10px;
+  background: #4f46e5;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: background 0.3s;
+}
+
+button:hover {
+  background: #3b82f6;
+}
+
+/* Create room link */
+.create-room {
+  margin-top: 15px;
+  font-size: 0.9rem;
+}
+
+.create-room a {
+  color: #4f8bff;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.create-room a:hover {
+  text-decoration: underline;
+}
+footer {
+  background: #111;              /* Dark background */
+  color: #fff;                   /* White text */
+  text-align: center;            /* Center content */
+  padding: 15px 10px;            /* Spacing */
+  font-size: 14px;
+  border-top: 1px solid #333;    /* Thin top border */
+  position: fixed;               /* Stick at bottom */
+  bottom: 0;
+  left: 0;
+  width: 100%;
+}
+
+footer a {
+  color: #4f8bff;                /* Link color */
+  text-decoration: none;
+  font-weight: bold;
+}
+
+footer a:hover {
+  text-decoration: underline;    /* Hover effect */
+  color: #3b82f6;
+}
+
+
+  /* Editor page css */
+
+  body {
+  margin: 0;
+  font-family: monospace;
+}
+
+.editor-container {
+  display: flex;
+  height: 100%;
+  width: 100vw;
+  background: #1e1e1e;
+  color: #d4d4d4;
+}
+
+/* Sidebar */
+.collab-bar {
+  width: 10%;
+  min-width: 120px;
+  background: #252526;
+  padding: 15px;
+  border-right: 1px solid #333;
+}
+.collab-bar h3 {
+  font-size: 14px;
+  margin-bottom: 15px;
+  color: #9cdcfe;
+}
+.member {
+  display: flex;
+  align-items: center;
+  margin-bottom: 12px;
+}
+.member img {
+  border-radius: 50%;
+  margin-right: 8px;
+}
+.member span {
+  font-size: 13px;
+  color: #fff;
+}
+
+/* Main Editor */
+.main-editor {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Tabs */
+.tabs {
+  display: flex;
+  background: #2d2d2d;
+  border-bottom: 1px solid #333;
+}
+.tab {
+  padding: 8px 15px;
+  border-right: 1px solid #333;
+  cursor: pointer;
+  font-size: 14px;
+}
+.tab.active {
+  background: #1e1e1e;
+  color: #fff;
+}
+
+/* Code Area */
+.code-area {
+  flex: 1;
+  padding: 15px;
+  font-size: 14px;
+  line-height: 1.5;
+  color: #9cdcfe;
+  background: #1e1e1e;
+  border: none;
+  outline: none;
+  resize: none;
+  font-family: monospace;
+  white-space: pre;
+}
+
+/* Controls */
+.controls {
+  background: #2d2d2d;
+  padding: 10px;
+  border-top: 1px solid #333;
+}
+.controls button {
+  background: #007acc;
+  border: none;
+  color: white;
+  padding: 6px 14px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 13px;
+}
+.controls button:hover {
+  background: #005f99;
+}
+
+/* Output */
+.output {
+  background: #111;
+  color: #d4d4d4;
+  padding: 10px;
+  border-top: 1px solid #333;
+  font-size: 13px;
+  min-height: 180px;
+}
+.output h4 {
+  margin: 0 0 5px;
+  color: #9cdcfe;
+}
+
+ /* editor page css */
+ .btn{
+  background-color: blue;
+  width: 100%;
+  margin-right: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  
+
+}
+.outputs{
+  margin-bottom: 40px;
+}
+.mainWrap{
+  display: grid;
+  grid-template-columns: 230px 1fr;
+  height: 100vh;
+
+}
+.aside{
+  background-color: #1c1e29;
+  padding: 16px;
+  color: white;
+  display: flex;
+  flex-direction: column;
+}
+.asideInner{
+  flex:1;
+}
+
+.clientsLists{
+  display: flex;
+  align-items: center;
+  flex-wrap:wrap ;
+  gap: 20px;
+}
+.client{
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  font-weight: bold;
+  margin: 10px 0;
+  
+}
+.avatar {
+  border-radius: 50%;
+  margin-bottom:10px;
+}
+
+.logo{
+  border-bottom: 1px solid white;
+  padding-bottom: 10px;
+}
+
+
+/* main editor */
+.editor-container {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  /* margin: 30px auto; */
+  background: #1e1e2e;
+  padding: 20px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.5);
+  color: white;
+}
+
+.editor-header {
+ 
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.editor-header h2 {
+  font-size: 20px;
+  font-weight: 600;
+  color: #ffcc00;
+}
+
+.language-select {
+  padding: 8px 14px;
+  background: #2a2a3d;
+  color: white;
+  border: 1px solid #444;
+  border-radius: 6px;
+  outline: none;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.language-select:hover {
+  background: #3a3a4d;
+  border-color: #666;
+}
+
+.cm-editor {
+  border-radius: 8px;
+  overflow: hidden;
+  font-size: 15px;
+  font-family: "Fira Code", monospace;
+}
+
+.cm-scroller {
+  scrollbar-width: thin;
+  scrollbar-color: #444 #1e1e2e;
+}
+
+.cm-scroller::-webkit-scrollbar {
+  width: 8px;
+}
+
+.cm-scroller::-webkit-scrollbar-thumb {
+  background-color: #444;
+  border-radius: 6px;
+}
+
+
+.run-btn-wrap {
+  margin-top: 10px;
+  text-align: right;
+}
+
+.run-btn {
+  background: #4caf50;
+  color: white;
+  padding: 8px 15px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.run-btn:hover {
+  background: #45a049;
+}
+
+.logo-1{
+ font-size: 50px;
+ padding-bottom: 10px;
+}
+
+
+/* //responsive */
+
+.mainWrap {
+  display: flex;
+  height: 100vh;
+  overflow: hidden;
+}
+
+/* Left sidebar */
+.aside {
+  width: 220px;
+  background: #1e1e1e;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 15px;
+  box-sizing: border-box;
+}
+
+/* Right editor section */
+.editor {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  padding: 15px;
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+/* Editor + Run + Output ek hi box ke andar */
+.editorContent {
+  display: flex;
+  flex-direction: column;
+  background: #222;
+  border-radius: 10px;
+
+  box-sizing: border-box;
+  flex: 1;
+  overflow: auto;
+}
+
+/* Run button */
+.editorContent .btn {
+  align-self: flex-end;
+  margin-top: 10px;
+}
+
+/* Output box */
+.outputBox {
+  margin-top: 10px;
+  padding: 10px;
+  background: #111;
+  color: lime;
+  border-radius: 6px;
+  min-height: 100px;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+/* ✅ Responsive */
+@media (max-width: 768px) {
+  .mainWrap {
+    flex-direction: column;
+  }
+
+  .aside {
+    width: 100%;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-around;
+  }
+
+  .editor {
+    width: 100%;
+    padding: 10px;
+  }
+
+  .editorContent {
+    padding: 10px;
+  }
+}
+/* 📱 Responsive media queries */
+@media (max-width: 768px) {
+  .aside {
+    width: 100%;
+    height: auto;
+    flex-direction: column;
+    border-right: none;
+    border-top: 1px solid #ddd;
+    padding: 10px;
+  }
+
+  .asideInner {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .clientsLists {
+    max-height: 150px;
+    width: 100%;
+  }
+
+  .btn {
+    font-size: 14px;
+    padding: 8px;
+  }
+}
+
+@media (max-width: 480px) {
+  .logoImage {
+    width: 60px;
+  }
+
+  .connected {
+    font-size: 16px;
+  }
+
+  .btn {
+    font-size: 13px;
+    padding: 7px;
+  }
+}
